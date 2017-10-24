@@ -9,10 +9,16 @@
 * Read the research paper.
 
 
-### Week 2 (October 8 - 15, 2017): _ongoing_
+### Week 2 (October 8 - 15, 2017):
 * Gathered further resources to learn more about the topic.
 * Initialized README file for the GitHub repository.
 
 
+### Week 3 (October 16 - 23, 2017):
+* Installed ns-3.
+* Read implementation method used in [Reproducing Stanford Research](https://reproducingnetworkresearch.wordpress.com/2017/06/05/cs244-17-low-rate-tcp-dos-attacks/).
 
+
+### Week 4 (October 24 - 31, 2017): _ongoing_
+* Discussed with TA regarding ns-3 models that can be used to start the initial implementation in ns-3.
 
