@@ -17,7 +17,9 @@ Low-Rate TCP DoS Attack is a type of attack that is hard to detect by simple cou
 This attack requires that the two hosts (attacker and sender) be connected to the receiver by at least one common link. The attack is based on flooding and congesting this link so that the packets sent by the sender fails. If the total traffic (DoS and TCP traffic) during a timescale that equals the RTT(Round Trip Time)-timescale (around 100ms), we can expect at least a few packets sent by the sender to be lost which will force the TCP flow to enter timeout and attempt to send a new packet RTO (Retransmission Time Out) seconds later. Now we start another burst of DoS flow exactly RTO seconds later, then we can expect the TCP flow to incur losses again and re-enter into timeout state, fails to exit timeout and throughput obtained will be zero.
 
 **Important Points:**
+
 Burst Length = RTT Timescale (around 100ms)
+
 Burst Period = RTO Timescale (at least 1s but depends on the Congestion Control Mechanism used)
 
 **Note:** If the burst period isn't very close to the RTO range but not equal, there will still be a decrease in throughput obtained but throughput will not be zero.
@@ -36,6 +38,7 @@ Setting of a RTO value is of important concern due to two reasons:
 - if set too high, flows will wait unnecessarily too long
 
 To address the former issue, Allman and Paxson experimentally showed that TCP achieves near-maximal throughput if there exists a lower bound for RTO of one second. (This also allows for clearing of congestion)
+
 TO address the latter issure, TCP sender maintains two state variables:
 - SRTT (Smoothed Round-Trip Time)
 - RTTVAR (Round-Trip Time Variation)
