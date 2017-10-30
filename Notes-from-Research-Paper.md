@@ -16,7 +16,7 @@ Low-Rate TCP DoS Attack is a type of attack that is hard to detect by simple cou
 
 This attack requires that the two hosts (attacker and sender) be connected to the receiver by at least one common link. The attack is based on flooding and congesting this link so that the packets sent by the sender fails. If the total traffic (DoS and TCP traffic) during a timescale that equals the RTT(Round Trip Time)-timescale (around 100ms), we can expect at least a few packets sent by the sender to be lost which will force the TCP flow to enter timeout and attempt to send a new packet RTO (Retransmission Time Out) seconds later. Now we start another burst of DoS flow exactly RTO seconds later, then we can expect the TCP flow to incur losses again and re-enter into timeout state, fails to exit timeout and throughput obtained will be zero.
 
-**Important Points: **
+**Important Points:**
 Burst Length = RTT Timescale (around 100ms)
 Burst Period = RTO Timescale (at least 1s but depends on the Congestion Control Mechanism used)
 
@@ -44,14 +44,18 @@ Calculation of SRTT, RTTVAR, RTO are as follows:
 
 Until the first measurement of RTT value, sender sets RTO value to three seconds.
 
-Let the first RTT measurement be R'
-The host then sets SRTT = R', RTTVAR = R'/2 and RTO = SRTT + max(G, 4*RTTVAR) where 
-G denotes Clock Granularity (usually <=100ms)
+Let the first RTT measurement be _R'_
+The host then sets 
+- SRTT = _R'_
+- RTTVAR = _R'/2_
+- RTO = SRTT + max(G, 4*RTTVAR) 
+where G denotes Clock Granularity (usually <=100ms)
 
 On subsequent RTT measurements, R' are made:
-RTTVAR = (1-beta)*RTTVAR + beta*|SRTT-R'|
-SRTT = (1-alpha)*SRTT + alpha*R'
-where alpha = 1/8 and beta = 1/4
+- RTTVAR = (1 - _beta_) * RTTVAR + _beta_ * |SRTT-_R'_|
+- SRTT = (1 - _alpha_) * SRTT + _alpha_ * _R'_
+
+where _alpha_ = 1/8 and _beta_ = 1/4
 
 Hence, final equation:
 RTO = max(minRTO, SRTT + max(G,4RTTVAR)) -- [1]
