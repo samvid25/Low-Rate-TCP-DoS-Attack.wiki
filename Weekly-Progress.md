@@ -19,6 +19,9 @@
 * Read implementation method used in [Reproducing Stanford Research](https://reproducingnetworkresearch.wordpress.com/2017/06/05/cs244-17-low-rate-tcp-dos-attacks/).
 
 
-### Week 4 (October 24 - 31, 2017): _ongoing_
+### Week 4 (October 24 - 31, 2017):
 * Discussed with TA regarding ns-3 models that can be used to start the initial implementation in ns-3.
+
+### Week 5 (November 1 - 7, 2017): _ongoing_
+* Met the professor and discussed and reviewed our plan of action for the project.
 
