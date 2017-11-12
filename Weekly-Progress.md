@@ -22,6 +22,12 @@
 ### Week 4 (October 24 - 31, 2017):
 * Discussed with TA regarding ns-3 models that can be used to start the initial implementation in ns-3.
 
-### Week 5 (November 1 - 7, 2017): _ongoing_
+### Week 5 (November 1 - 7, 2017):
 * Met the professor and discussed and reviewed our plan of action for the project.
+* Built the basic network topology in ns-3.
+
+### Week 6 (November 8 - 15, 2017): _ongoing_
+* Installed the applications on the nodes.
+* Successfully simulated the attack after experimenting with different burst frequencies.
+* Updated the professor with our progress.
 
