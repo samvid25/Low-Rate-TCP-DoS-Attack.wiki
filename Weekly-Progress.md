@@ -26,8 +26,10 @@
 * Met the professor and discussed and reviewed our plan of action for the project.
 * Built the basic network topology in ns-3.
 
-### Week 6 (November 8 - 15, 2017): _ongoing_
+### Week 6 (November 8 - 15, 2017):
 * Installed the applications on the nodes.
 * Successfully simulated the attack after experimenting with different burst frequencies.
 * Updated the professor with our progress.
+* Cleaned the code and repository.
+* Successfully completed the project.
 
